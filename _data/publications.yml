@@ -54,7 +54,6 @@
   source: Computer Speech & Language, article 101821
   links:
     - { name: Paper, url: "https://www.sciencedirect.com/science/article/pii/S0885230825000464" }
-    - { name: arXiv, url: "https://arxiv.org/abs/2403.06387" }
 
 - title: "M-BEST-RQ: A multi-channel speech foundation model for smart glasses"
   authors: Yufeng Yang, Desh Raj, Ju Lin, Niko Moritz, Junteng Jia, Gil Keren, Egor Lakomkin, Yiteng Huang, Jacob Donley, Jay Mahadeokar, Ozlem Kalinli
@@ -65,7 +64,6 @@
   source: Proc. IEEE ICASSP 2025
   links:
     - { name: Paper, url: "/files/icassp25_mbestrq.pdf" }
-    - { name: arXiv, url: "https://arxiv.org/abs/2409.11494" }
 
 - title: Elevating robust ASR by decoupling multi-channel speaker separation and speech recognition
   authors: Yufeng Yang, Hassan Taherian, Vahid Ahmadi Kalkhorani, DeLiang Wang
