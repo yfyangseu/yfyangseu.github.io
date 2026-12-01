@@ -28,18 +28,9 @@ plugins:
   - jekyll-seo-tag
   - jekyll-redirect-from
 
-# Keep the unlinked CV PDFs out of the sitemap.
-defaults:
-  - scope: { path: "files/CV_0106.pdf" }
-    values: { sitemap: false }
-  - scope: { path: "files/CV_Yufeng.pdf" }
-    values: { sitemap: false }
-
 exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
-  - LICENSE
   - vendor
   - .bundle
-  - files/Readme.md
