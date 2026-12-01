@@ -104,10 +104,22 @@ redirect_from:
       <div class="two">
         <div>
           <h2>Service</h2>
-          <ul class="plain">
-            <li><b>Reviewer:</b> {{ site.data.service.reviewer | join: ", " | escape }}</li>
-            <li><b>Volunteer:</b> {{ site.data.service.volunteer | join: ", " | escape }}</li>
-          </ul>
+          <div class="svc-group">
+            <h3>Reviewer</h3>
+            <ul class="plain">
+              {%- for v in site.data.service.reviewer %}
+              <li>{{ v | escape }}</li>
+              {%- endfor %}
+            </ul>
+          </div>
+          <div class="svc-group">
+            <h3>Volunteer</h3>
+            <ul class="plain">
+              {%- for v in site.data.service.volunteer %}
+              <li>{{ v | escape }}</li>
+              {%- endfor %}
+            </ul>
+          </div>
         </div>
         <div>
           <h2>Awards</h2>

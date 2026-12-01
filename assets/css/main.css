@@ -113,3 +113,5 @@ footer.foot { border-top: 1px solid var(--line); color: var(--faint); font-size:
 
 .intro.sub { font-size: 16px; color: var(--muted); }
 .tl-org a { color: inherit; }
+.svc-group + .svc-group { margin-top: 16px; }
+.svc-group h3 { font-size: 15px; font-weight: 600; margin: 0 0 6px; color: var(--text); }
