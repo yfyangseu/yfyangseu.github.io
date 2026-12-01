@@ -5,11 +5,15 @@
   org: Netflix
   dates: Jun 2026 – Present
   logo: /files/Netflix_Logo_RGB.png
-  summary: LLM-based multilingual ASR for subtitles & dubbing
+  summary: Post-training a multilingual 7B speech LLM for long-form transcription, subtitles & dubbing
   details:
-    - Fine-tuned and improved an LLM-based multilingual ASR model, outperforming the production baseline across 30+ languages and diverse content types
-    - Designed data cleaning and filtering pipelines (format normalization, audio-text mismatch filtering, repetition cleaning) that reduced hallucinations and improved training data quality
-    - Ran large-scale multilingual training and evaluation; debugged model and pipeline issues to improve training stability and ASR performance
+    - Post-trained a 7B speech LLM (LoRA SFT with multi-node FSDP on 32× H200 GPUs) to turn full-length audio into timed, speaker-attributed transcripts in 35+ languages, in both subtitle and dubbing-script styles
+    - Built the integrated post-training recipe that the team adopted as its baseline for subsequent models
+    - Owned training-data quality for post-training, building label filters and cleaners that target repetition loops, hallucinated silence and speaker confusion, each validated by single-variable ablations; three became part of the team's default data pipeline
+    - Designed a Whisper-based label referee on Spark that audits subtitle-derived supervision at corpus scale across 48 languages, repairing timestamps and down-weighting likely label errors instead of overwriting them
+    - Scaled long-context post-training from 60- to 90-minute audio windows (128K tokens) on H200, and ported the training stack to NVIDIA B300 for 120-minute, 200K-token windows
+    - Developed subtitle-style post-training on multilingual closed captions, with an explicit subtitle/dubbing style control and caption-aware evaluation
+    - Built the multilingual evaluation stack (sharded multi-GPU inference, paired bootstrap significance testing) used to decide training-recipe changes
 
 - title: Research Scientist Intern
   org: Meta
