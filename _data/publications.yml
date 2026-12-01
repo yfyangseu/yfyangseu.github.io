@@ -13,7 +13,7 @@
   speech: true
   source: Proc. Interspeech 2026, pp. 6584–6588
   links:
-    - { name: PDF, url: "https://www.isca-archive.org/interspeech_2026/yang26h_interspeech.pdf" }
+    - { name: Paper, url: "https://www.isca-archive.org/interspeech_2026/yang26h_interspeech.pdf" }
 
 - title: Multi-channel differential ASR for robust wearer speech recognition on smart glasses
   authors: Yufeng Yang, Yiteng Huang, Yong Xu, Li Wan, Suwon Shon, Yang Liu, Yifeng Fan, Zhaojun Yang, Olivier Siohan, Yue Liu, Ming Sun, Florian Metze
@@ -23,7 +23,7 @@
   speech: true
   source: Proc. Interspeech 2026, pp. 4762–4766
   links:
-    - { name: PDF, url: "https://www.isca-archive.org/interspeech_2026/yang26_interspeech.pdf" }
+    - { name: Paper, url: "https://www.isca-archive.org/interspeech_2026/yang26_interspeech.pdf" }
 
 - title: Elevating robust multi-talker ASR by decoupling speaker separation and speech recognition
   authors: Yufeng Yang, Hassan Taherian, Vahid Ahmadi Kalkhorani, DeLiang Wang
@@ -64,7 +64,7 @@
   speech: true
   source: Proc. IEEE ICASSP 2025
   links:
-    - { name: PDF, url: "/files/icassp25_mbestrq.pdf" }
+    - { name: Paper, url: "/files/icassp25_mbestrq.pdf" }
     - { name: arXiv, url: "https://arxiv.org/abs/2409.11494" }
 
 - title: Elevating robust ASR by decoupling multi-channel speaker separation and speech recognition
@@ -75,7 +75,7 @@
   speech: true
   source: Proc. IEEE ICASSP 2025
   links:
-    - { name: PDF, url: "/files/icassp25_elevating.pdf" }
+    - { name: Paper, url: "/files/icassp25_elevating.pdf" }
 
 - title: Time-domain speech enhancement for robust automatic speech recognition
   authors: Yufeng Yang, Ashutosh Pandey, DeLiang Wang
@@ -85,7 +85,7 @@
   speech: true
   source: Proc. Interspeech 2023, pp. 4913–4917
   links:
-    - { name: PDF, url: "https://www.isca-archive.org/interspeech_2023/yang23_interspeech.pdf" }
+    - { name: Paper, url: "https://www.isca-archive.org/interspeech_2023/yang23_interspeech.pdf" }
 
 - title: A Conformer based acoustic model for robust automatic speech recognition
   authors: Yufeng Yang, Peidong Wang, DeLiang Wang
@@ -95,7 +95,7 @@
   speech: true
   source: arXiv:2203.00725
   links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2203.00725" }
+    - { name: Paper, url: "https://arxiv.org/abs/2203.00725" }
 
 - title: "EACELEB: An East Asian language speaking celebrity dataset for speaker recognition"
   authors: Desmond Caulley, Yufeng Yang, David Anderson
@@ -105,7 +105,7 @@
   speech: true
   source: arXiv:2203.05333
   links:
-    - { name: arXiv, url: "https://arxiv.org/abs/2203.05333" }
+    - { name: Paper, url: "https://arxiv.org/abs/2203.05333" }
 
 - title: Residual-based detections and unified architecture for massive MIMO uplink
   authors: Chuan Zhang*, Yufeng Yang*, Shunqing Zhang, Zaichen Zhang, Xiaohu You
@@ -116,7 +116,7 @@
   co_first: true
   source: Journal of Signal Processing Systems, vol. 91, no. 9, pp. 1039–1052
   links:
-    - { name: PDF, url: "/files/2017-JSPS.pdf" }
+    - { name: Paper, url: "/files/2017-JSPS.pdf" }
 
 - title: Efficient compressed Landweber detector for massive MIMO
   authors: Yufeng Yang, Wence Zhang, Jiejun Jin, Zaichen Zhang, Xiaohu You, Chuan Zhang
@@ -126,7 +126,7 @@
   speech: false
   source: Proc. IEEE SiPS 2018, pp. 65–70
   links:
-    - { name: PDF, url: "/files/2018-SiPS.pdf" }
+    - { name: Paper, url: "/files/2018-SiPS.pdf" }
 
 - title: An efficient conjugate residual detector for massive MIMO systems
   authors: Yufeng Yang, Ye Xue, Xiaohu You, Chuan Zhang
@@ -136,4 +136,4 @@
   speech: false
   source: Proc. IEEE SiPS 2017, pp. 1–6
   links:
-    - { name: PDF, url: "/files/2017-SiPS.pdf" }
+    - { name: Paper, url: "/files/2017-SiPS.pdf" }
