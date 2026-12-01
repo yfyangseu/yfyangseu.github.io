@@ -78,8 +78,9 @@ h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.09em; color: 
 .tl-date { color: var(--faint); font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 details summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-top: 4px; list-style: none; }
 details summary::-webkit-details-marker { display: none; }
-details summary::before { content: "▸ "; }
-details[open] summary::before { content: "▾ "; }
+details summary .toggle { margin-left: 10px; font-size: 13px; color: var(--accent); white-space: nowrap; opacity: .75; }
+details summary:hover .toggle { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
+details:not([open]) .hide, details[open] .show { display: none; }
 details ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
 details ul li { margin: 4px 0; }
 .badge-paper { display: inline-block; font-size: 12px; background: var(--accent-soft); color: var(--accent); padding: 1px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 2px; }

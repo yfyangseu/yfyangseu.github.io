@@ -61,7 +61,7 @@ redirect_from:
           <div>
             <div class="tl-head"><span><span class="tl-title">{{ x.title }}</span> · <span class="tl-org">{{ x.org }}</span>{% if x.badge %}<span class="badge-paper">{{ x.badge }}</span>{% endif %}</span><span class="tl-date">{{ x.dates }}</span></div>
             {%- if x.details %}
-            <details open><summary>{{ x.summary | escape }}</summary>
+            <details><summary>{{ x.summary | escape }}<span class="toggle"><span class="show">Show details ▸</span><span class="hide">Hide details ▾</span></span></summary>
               <ul>{% for d in x.details %}<li>{{ d | escape }}</li>{% endfor %}</ul>
             </details>
             {%- endif %}
