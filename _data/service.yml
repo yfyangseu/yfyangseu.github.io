@@ -1,12 +1,13 @@
+# Ordered by relevance to the speech community.
 reviewer:
-  - IEEE ICASSP
   - Interspeech
+  - IEEE ICASSP
   - IEEE SLT
-  - IEEE Signal Processing Letters
-  - IEEE Transactions on Signal Processing
   - Computer Speech & Language
-  - IEEE MWCAS
+  - IEEE Transactions on Signal Processing
+  - IEEE Signal Processing Letters
   - IEEE ISCAS
+  - IEEE MWCAS
 
 volunteer:
   - IEEE WCSP
