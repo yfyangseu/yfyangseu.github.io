@@ -7,8 +7,8 @@
   logo: /files/Netflix_Logo_RGB.png
   summary: LLM-based multilingual ASR for subtitles & dubbing
   details:
-    - Fine-tuned and improved an LLM-based multilingual ASR model, outperforming the production baseline across 30+ languages and diverse content types
-    - Designed data cleaning and filtering pipelines (format normalization, audio-text mismatch filtering, repetition cleaning) that reduced hallucinations and improved training data quality
+    - Post-trained a 7B speech LLM (LoRA SFT with multi-node FSDP on 32× H200 GPUs) to turn full-length audio into timed, speaker-attributed transcripts in 35+ languages, in both subtitle and dubbing-script styles
+    - Owned training-data quality for post-training, building label filters and cleaners that target repetition loops, hallucinated silence and speaker confusion, each validated by single-variable ablations; three became part of the team's default data pipeline
     - Ran large-scale multilingual training and evaluation; debugged model and pipeline issues to improve training stability and ASR performance
 
 - title: Research Scientist Intern
