@@ -1,0 +1,50 @@
+# Shown in order, top to bottom.
+# summary: one line shown before expanding; details: bullets shown when expanded.
+# badge (optional): small tag next to the title, e.g. the resulting paper.
+- title: Research Engineer
+  org: Netflix
+  dates: Jun 2026 – Present
+  logo: /files/Netflix_Logo_RGB.png
+  summary: LLM-based multilingual ASR for subtitles & dubbing
+  details:
+    - Fine-tuned and improved an LLM-based multilingual ASR model, outperforming the production baseline across 30+ languages and diverse content types
+    - Designed data cleaning and filtering pipelines (format normalization, audio-text mismatch filtering, repetition cleaning) that reduced hallucinations and improved training data quality
+    - Ran large-scale multilingual training and evaluation; debugged model and pipeline issues to improve training stability and ASR performance
+
+- title: Research Scientist Intern
+  org: Meta
+  dates: May – Aug 2025
+  logo: /files/meta_s.png
+  badge: Interspeech '26
+  summary: Multi-channel differential ASR for smart glasses
+  details:
+    - Improved robustness of wearer speech recognition against side-talk in real-world scenarios
+    - Integrated complementary frontends for on-device streaming ASR without increasing latency
+    - Up to 18% relative WER reduction over the internal baseline under streaming and on-device Bluetooth bandwidth constraints
+
+- title: Research Scientist Intern
+  org: Meta
+  dates: May – Aug 2024
+  logo: /files/meta_s.png
+  badge: ICASSP '25
+  summary: "M-BEST-RQ: array-agnostic multi-channel speech foundation model"
+  details:
+    - A model trained on one device generalizes across wearable devices on conversational ASR, source localization, and wearer VAD
+    - With only 8 hours of labeled fine-tuning data, achieved a 3% absolute WER reduction over a baseline trained on 2k hours
+
+- title: Research Intern
+  org: Mitsubishi Electric Research Laboratories
+  dates: May – Aug 2023
+  logo: /files/merl.jpg
+  summary: Unsupervised source separation with self-supervised representations
+  details:
+    - Developed unsupervised source separation methods leveraging SSL representations for multi-talker scenarios
+    - Evaluated separation quality and representation transfer across acoustic conditions
+
+- title: Research Intern
+  org: Microsoft Research Asia
+  dates: May – Aug 2019
+  logo: /files/msra.png
+  summary: Overlapped speech detection & speaker separation
+  details:
+    - Developed and evaluated models for overlapped speech detection and speaker separation in conversational scenarios

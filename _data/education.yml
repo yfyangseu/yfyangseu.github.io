@@ -1,0 +1,21 @@
+# Shown in order, top to bottom.
+- degree: Ph.D., Computer Science & Engineering
+  school: The Ohio State University
+  advisor: Prof. DeLiang Wang
+  dates: 2020 – 2026
+  logo: /files/osu.png
+  url: https://www.osu.edu/
+
+- degree: M.S., Electrical & Computer Engineering
+  school: Georgia Institute of Technology
+  advisor: Prof. David V. Anderson
+  dates: 2018 – 2020
+  logo: /files/gatech.png
+  url: https://www.gatech.edu/
+
+- degree: B.E., Information Engineering
+  school: Southeast University
+  advisor: Prof. Chuan Zhang
+  dates: 2014 – 2018
+  logo: /files/seu.png
+  url: https://www.seu.edu.cn/english/
