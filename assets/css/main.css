@@ -1,20 +1,20 @@
 :root {
   --bg: #fbfbfa; --surface: #ffffff; --text: #1d1f23; --muted: #5d636e; --faint: #8a909a;
   --line: #e6e6e3; --accent: #b4232a; --accent-soft: #fbeaea; --chip: #f1f1ef;
-  --blue: #1f5fa8; --blue-soft: #e8f0fb;
+  --teal: #0f766e; --teal-soft: #e2f3f0;
   --radius: 10px;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #121315; --surface: #1a1c1f; --text: #e8e9eb; --muted: #a3a8b1; --faint: #757b85;
     --line: #2a2d31; --accent: #ff6b6b; --accent-soft: #3a1f21; --chip: #24272b;
-    --blue: #7fb0ff; --blue-soft: #1c2a3d;
+    --teal: #5fd4c4; --teal-soft: #14302c;
   }
 }
 :root[data-theme="dark"] {
   --bg: #121315; --surface: #1a1c1f; --text: #e8e9eb; --muted: #a3a8b1; --faint: #757b85;
   --line: #2a2d31; --accent: #ff6b6b; --accent-soft: #3a1f21; --chip: #24272b;
-  --blue: #7fb0ff; --blue-soft: #1c2a3d;
+  --teal: #5fd4c4; --teal-soft: #14302c;
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -96,7 +96,7 @@ details ul li { margin: 4px 0; }
 @media (max-width: 560px) { .pub { grid-template-columns: 1fr; gap: 6px; } }
 .venue { align-self: start; text-align: center; font-size: 12px; font-weight: 650; letter-spacing: 0.02em; padding: 4px 6px; border-radius: 6px; background: var(--chip); color: var(--muted); }
 .venue.conf { background: var(--accent-soft); color: var(--accent); }
-.venue.journal { background: var(--blue-soft); color: var(--blue); }
+.venue.journal { background: var(--teal-soft); color: var(--teal); }
 .venue.preprint { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); }
 .pub-title { font-weight: 600; line-height: 1.4; }
 .pub-authors { color: var(--muted); font-size: 14.5px; margin-top: 2px; }
