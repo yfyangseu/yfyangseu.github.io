@@ -85,7 +85,7 @@ redirect_from:
         {%- if p.co_first or lead == a.name %}{% assign is_first = true %}{% else %}{% assign is_first = false %}{% endif -%}
         {%- capture yy %}{{ p.year }}{% endcapture %}
         <div class="pub" data-first="{{ is_first }}" data-type="{{ p.type }}" data-speech="{{ p.speech }}">
-          <div class="venue{% if p.type == 'conf' %} conf{% endif %}">{{ p.venue }} {{ yy | slice: 2, 2 }}</div>
+          <div class="venue {{ p.type }}">{{ p.venue }} {{ yy | slice: 2, 2 }}</div>
           <div>
             <div class="pub-title">{{ p.title | escape }}</div>
             <div class="pub-authors">{{ p.authors | escape | replace: a.name, "<b>Yufeng Yang</b>" }}</div>
